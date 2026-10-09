@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Mehdi Benabid - Développeur Web Junior</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #d7dde7;
+        color: #0f172a;
+        font-family: Inter, Arial, sans-serif;
+        line-height: 1.36;
+      }
+
+      .page {
+        width: 210mm;
+        height: 297mm;
+        display: grid;
+        grid-template-columns: 67mm 1fr;
+        overflow: hidden;
+        background: #f8fafc;
+      }
+
+      .sidebar {
+        position: relative;
+        padding: 12mm 7mm;
+        color: #f8fafc;
+        background:
+          radial-gradient(circle at 40% 5%, rgba(37, 99, 235, 0.42), transparent 36%),
+          linear-gradient(180deg, #172a52 0%, #08101f 78%, #050816 100%);
+      }
+
+      .photo {
+        width: 42mm;
+        height: 42mm;
+        margin: 0 auto 8mm;
+        border: 1.6mm solid rgba(59, 130, 246, 0.78);
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center 28%;
+        background: #cbd5e1;
+        box-shadow: 0 0 26px rgba(37, 99, 235, 0.38);
+      }
+
+      .name {
+        margin: 0;
+        text-align: center;
+        font-size: 28px;
+        font-weight: 900;
+        letter-spacing: 0;
+        line-height: 0.96;
+      }
+
+      .name span {
+        display: block;
+        color: #3b82f6;
+      }
+
+      .role {
+        width: max-content;
+        max-width: 100%;
+        margin: 6mm auto 11mm;
+        padding-top: 4mm;
+        border-top: 1px solid rgba(248, 250, 252, 0.75);
+        text-align: center;
+        color: #e5edf8;
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 1.6px;
+        text-transform: uppercase;
+      }
+
+      .side-section {
+        margin-top: 9mm;
+      }
+
+      .side-title {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin: 0 0 5mm;
+        padding: 2.4mm 7mm;
+        border: 1.2px solid #2563eb;
+        border-radius: 999px;
+        color: #ffffff;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.9px;
+        text-transform: uppercase;
+        box-shadow: 0 0 18px rgba(37, 99, 235, 0.18);
+      }
+
+      .side-list {
+        display: grid;
+        gap: 3.4mm;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        color: #f8fafc;
+        font-size: 10.1px;
+      }
+
+      .side-list li {
+        color: #f8fafc;
+        overflow-wrap: anywhere;
+      }
+
+      .side-list strong {
+        color: #dbeafe;
+      }
+
+      .language {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .main {
+        padding: 11mm 10mm 10mm 9mm;
+        background:
+          radial-gradient(circle at 90% 0%, rgba(37, 99, 235, 0.08), transparent 32%),
+          #ffffff;
+      }
+
+      .section {
+        margin-bottom: 6.2mm;
+      }
+
+      .section-title {
+        display: flex;
+        align-items: center;
+        gap: 3.2mm;
+        margin: 0 0 3.2mm;
+        color: #0f172a;
+        font-size: 17px;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .section-title::before {
+        content: "";
+        width: 8.5mm;
+        height: 8.5mm;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #2563eb, #3b82f6);
+        box-shadow: 0 0 18px rgba(37, 99, 235, 0.32);
+      }
+
+      .rule {
+        height: 1px;
+        margin: -1.8mm 0 4mm 11.7mm;
+        background: linear-gradient(90deg, #2563eb 0 30%, #d7dde7 30% 100%);
+      }
+
+      p {
+        margin: 0;
+        color: #334155;
+        font-size: 10.8px;
+      }
+
+      .item {
+        margin-bottom: 4.5mm;
+      }
+
+      .item-header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 6mm;
+        margin-bottom: 1.2mm;
+      }
+
+      h3 {
+        margin: 0;
+        color: #0f172a;
+        font-size: 12.8px;
+        font-weight: 900;
+      }
+
+      .meta {
+        color: #64748b;
+        font-size: 10px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .sub {
+        margin-bottom: 2mm;
+        color: #2563eb;
+        font-size: 10.5px;
+        font-weight: 800;
+      }
+
+      ul {
+        margin: 1.6mm 0 0;
+        padding-left: 4.5mm;
+        color: #334155;
+        font-size: 10.4px;
+      }
+
+      li {
+        margin-bottom: 0.8mm;
+      }
+
+      .skills {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2.4mm;
+      }
+
+      .skill-card {
+        min-height: 19mm;
+        padding: 3.3mm;
+        border: 1px solid #e2e8f0;
+        border-radius: 4mm;
+        background: #f8fafc;
+      }
+
+      .skill-card strong {
+        display: block;
+        margin-bottom: 1.4mm;
+        color: #2563eb;
+        font-size: 10.8px;
+        text-transform: uppercase;
+      }
+
+      .skill-card span {
+        color: #334155;
+        font-size: 10.1px;
+      }
+
+      .projects {
+        display: grid;
+        gap: 3.2mm;
+      }
+
+      .project {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding-bottom: 3mm;
+        border-bottom: 1px solid #e2e8f0;
+      }
+
+      .project:last-child {
+        padding-bottom: 0;
+        border-bottom: 0;
+      }
+
+      .project h3 {
+        color: #2563eb;
+      }
+
+      .links {
+        margin-top: 1.2mm;
+        color: #2563eb;
+        font-size: 9.7px;
+        overflow-wrap: anywhere;
+      }
+
+      .note {
+        color: #64748b;
+        font-size: 10px;
+        font-weight: 700;
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+
+        .page {
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <aside class="sidebar">
+        <img class="photo" src="../public/mehdi-photo.jpeg" alt="Photo de Mehdi Benabid" />
+
+        <h1 class="name">MEHDI <span>BENABID</span></h1>
+        <div class="role">Développeur web junior</div>
+
+        <section class="side-section">
+          <h2 class="side-title">Contact</h2>
+          <ul class="side-list">
+            <li>Nanterre, France</li>
+            <li>benabid.mehdi2009@gmail.com</li>
+            <li>+33 6 25 10 00 94</li>
+            <li>github.com/aissamehde09</li>
+            <li>linkedin.com/in/mehdi-benabid</li>
+          </ul>
+        </section>
+
+        <section class="side-section">
+          <h2 class="side-title">Langues</h2>
+          <ul class="side-list">
+            <li class="language"><span>Français</span><strong>courant</strong></li>
+            <li class="language"><span>Anglais</span><strong>technique</strong></li>
+          </ul>
+        </section>
+
+        <section class="side-section">
+          <h2 class="side-title">Atouts</h2>
+          <ul class="side-list">
+            <li>Développement web</li>
+            <li>UI/UX Design</li>
+            <li>Apprentissage continu</li>
+            <li>Travail en équipe</li>
+            <li>Veille technologique</li>
+          </ul>
+        </section>
+
+        <section class="side-section">
+          <h2 class="side-title">Objectif</h2>
+          <ul class="side-list">
+            <li>Alternance en développement web à partir de 2027.</li>
+          </ul>
+        </section>
+      </aside>
+
+      <section class="main">
+        <section class="section">
+          <h2 class="section-title">Profil</h2>
+          <div class="rule"></div>
+          <p>
+            Développeur web junior en formation Développeur Web et Web Mobile (DWWM) au Centre Européen de Formation
+            (2025-2027), actuellement en stage au sein de la DSI d'Ayvens. Je développe des projets web front-end et
+            back-end avec HTML/CSS, JavaScript, React/Next.js, Node.js/Express et des bases de données SQL/NoSQL. Je
+            recherche une alternance en développement web pour 2027 afin de consolider mes compétences sur des projets
+            concrets en entreprise.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Expérience professionnelle</h2>
+          <div class="rule"></div>
+          <article class="item">
+            <div class="item-header">
+              <h3>Stagiaire en informatique / développement web</h3>
+              <span class="meta">5 oct. - 13 nov. 2026</span>
+            </div>
+            <div class="sub">Ayvens - Direction des Systèmes d'Information (DSI) · 6 semaines</div>
+            <ul>
+              <li>Découverte du fonctionnement d'une DSI dans une grande entreprise.</li>
+              <li>Intégration au sein d'une équipe informatique.</li>
+              <li>Découverte des méthodes de travail et des outils professionnels.</li>
+              <li>Participation aux activités techniques selon les missions réellement confiées.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Compétences techniques</h2>
+          <div class="rule"></div>
+          <div class="skills">
+            <div class="skill-card">
+              <strong>Front-end</strong>
+              <span>HTML5, CSS3, JavaScript, React, Next.js</span>
+            </div>
+            <div class="skill-card">
+              <strong>Back-end</strong>
+              <span>Node.js, Express.js, PHP</span>
+            </div>
+            <div class="skill-card">
+              <strong>Bases de données</strong>
+              <span>MySQL, MongoDB, Supabase</span>
+            </div>
+            <div class="skill-card">
+              <strong>Outils</strong>
+              <span>Git, GitHub, VS Code, Vercel, Railway</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Projets réalisés</h2>
+          <div class="rule"></div>
+          <div class="projects">
+            <article class="project">
+              <h3>To-Do List App</h3>
+              <ul>
+                <li>Application de gestion de tâches développée en HTML, CSS et JavaScript.</li>
+                <li>Création, suppression de tâches et interface responsive.</li>
+                <li>Déploiement avec Vercel.</li>
+              </ul>
+              <div class="links">to-do-list-vert-one.vercel.app</div>
+            </article>
+
+            <article class="project">
+              <h3>Trouve Ton Artisan</h3>
+              <ul>
+                <li>Application web responsive avec navigation SPA et interface React.</li>
+                <li>Travail d'intégration UI/UX pour faciliter la recherche d'artisans.</li>
+                <li>Déploiement avec Vercel.</li>
+              </ul>
+              <div class="links">trouve-ton-artisan-ab7z.vercel.app</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Formation</h2>
+          <div class="rule"></div>
+          <article class="item">
+            <div class="item-header">
+              <h3>Développeur Web et Web Mobile (DWWM) - en cours</h3>
+              <span class="meta">2025 - 2027</span>
+            </div>
+            <div class="sub">Centre Européen de Formation (CEF)</div>
+            <p>
+              Parcours orienté développement web front-end, back-end, bases de données, responsive design, UX/UI,
+              cybersécurité et algorithmique. Certification CEF validée, intitulé exact à confirmer.
+            </p>
+          </article>
+          <article class="item">
+            <h3>Python et algorithmique</h3>
+            <p>Formation complémentaire en présentiel.</p>
+          </article>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

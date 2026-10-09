@@ -6,7 +6,6 @@ import {
   faPhone,
   faServer,
   faTerminal,
-  faTrain,
 } from "@fortawesome/free-solid-svg-icons";
 import { faFigma, faGitAlt, faGithub, faLinkedinIn } from "@fortawesome/free-brands-svg-icons";
 
@@ -81,7 +80,7 @@ export const toolCards = [
   { label: "Git", icon: faGitAlt },
   { label: "GitHub", icon: faGithub },
   { label: "Vercel", image: "/brand-icons/vercel.svg" },
-  { label: "Railway", icon: faTrain },
+  { label: "Railway", image: "/brand-icons/railway.svg" },
   { label: "Figma", icon: faFigma },
 ];
 

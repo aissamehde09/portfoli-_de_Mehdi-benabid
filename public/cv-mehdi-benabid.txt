@@ -1,16 +1,53 @@
 Mehdi Benabid
-Developpeur Web Junior
+Développeur Web Junior
 
-Email : benabid.mehdi2009@gmail.com
-Telephone : +33 6 25 10 00 94
-GitHub : https://github.com/aissamehde09
+Objectif : alternance en développement web pour 2027.
 
-Competences :
-- Frontend : HTML, CSS, JavaScript, React
-- Backend : Node.js, Express.js
-- Database : MongoDB, MySQL
-- Outils : Git, GitHub, Vercel, Railway, Figma
+Contact :
+- Nanterre, France
+- benabid.mehdi2009@gmail.com
+- +33 6 25 10 00 94
+- GitHub : https://github.com/aissamehde09
+- LinkedIn : https://linkedin.com/in/mehdi-benabid
 
-Projets :
-- To-Do List App : https://to-do-list-vert-one.vercel.app/
-- Trouve Ton Artisan : https://trouve-ton-artisan-ab7z.vercel.app/
+Profil :
+Développeur web junior en formation Développeur Web et Web Mobile (DWWM) au Centre Européen de Formation (2025-2027), actuellement en stage au sein de la DSI d'Ayvens. Je développe des projets web front-end et back-end avec HTML/CSS, JavaScript, React/Next.js, Node.js/Express et des bases de données SQL/NoSQL. Je recherche une alternance en développement web pour 2027 afin de consolider mes compétences sur des projets concrets en entreprise.
+
+Expérience professionnelle :
+Ayvens - Direction des Systèmes d'Information (DSI)
+Stagiaire en informatique / développement web
+Période : 5 octobre au 13 novembre 2026 (6 semaines)
+- Découverte du fonctionnement d'une DSI dans une grande entreprise.
+- Intégration au sein d'une équipe informatique.
+- Découverte des méthodes de travail et des outils professionnels.
+- Participation aux activités techniques selon les missions réellement confiées.
+
+Compétences techniques :
+- Front-end : HTML5, CSS3, JavaScript, React, Next.js
+- Back-end : Node.js, Express.js, PHP
+- Bases de données : MySQL, MongoDB, Supabase
+- Outils : Git, GitHub, VS Code, Vercel, Railway
+
+Projets réalisés :
+To-Do List App
+- Application de gestion de tâches développée en HTML, CSS et JavaScript.
+- Création, suppression de tâches et interface responsive.
+- Déploiement avec Vercel.
+- https://to-do-list-vert-one.vercel.app/
+
+Trouve Ton Artisan
+- Application web responsive avec navigation SPA et interface React.
+- Travail d'intégration UI/UX pour faciliter la recherche d'artisans.
+- Déploiement avec Vercel.
+- https://trouve-ton-artisan-ab7z.vercel.app/
+
+Formation :
+Développeur Web et Web Mobile (DWWM) - en cours
+Centre Européen de Formation (CEF), 2025-2027
+Certification CEF validée, intitulé exact à confirmer.
+
+Formation complémentaire : Python et algorithmique (présentiel).
+
+Langues :
+- Français courant
+- Anglais technique
