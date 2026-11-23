@@ -19,10 +19,11 @@ export const navItems = [
 
 export const projects = [
   {
-    title: "To-Do List App",
-    description: "Une application simple pour organiser ses tâches, pensée pour rester claire sur mobile comme sur desktop.",
+    title: "Journal de quêtes",
+    description: "Une to-do list à l'univers pixel art pour organiser ses tâches sous forme de quêtes, dans une interface inspirée des jeux rétro.",
     stack: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "https://to-do-list-vert-one.vercel.app/",
+    liveUrl: "https://to-do-list-pixel.vercel.app/",
+    image: "/project-todo-pixel.png",
     githubUrl: "https://github.com/aissamehde09",
     type: "todo",
   },
@@ -31,6 +32,7 @@ export const projects = [
     description: "Un projet de mise en relation avec une interface directe pour chercher un artisan plus facilement.",
     stack: ["React", "Node.js", "MySQL"],
     liveUrl: "https://trouve-ton-artisan-ab7z.vercel.app/",
+    image: "/project-artisan.svg",
     githubUrl: "https://github.com/aissamehde09",
     type: "artisan",
   },

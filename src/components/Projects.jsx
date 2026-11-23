@@ -17,7 +17,7 @@ export function Projects() {
           <motion.article className="project-card" key={project.title} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ duration: 0.5, delay: index * 0.08 }}>
             <a className={`project-preview project-preview-${project.type}`} href={project.liveUrl} target="_blank" rel="noreferrer" aria-label={`Découvrir ${project.title}`}>
               <div className="preview-toolbar" aria-hidden="true"><span /><span /><span /><span className="preview-domain">{new URL(project.liveUrl).hostname}</span><FontAwesomeIcon icon={faArrowUpRightFromSquare} /></div>
-              <img src={`/project-${project.type}.svg`} alt={`Aperçu de ${project.title}`} loading="lazy" />
+              <img src={project.image} alt={`Aperçu de ${project.title}`} loading="lazy" />
             </a>
             <div className="project-body">
               <div className="project-title-row"><span className="project-number">0{index + 1}</span><h3>{project.title}</h3><span className="project-status">En ligne</span></div>
