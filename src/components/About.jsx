@@ -24,7 +24,6 @@ export function About() {
           <figcaption><span>Mehdi Benabid</span><span>Nanterre, France</span></figcaption>
         </motion.figure>
       </div>
-      <div className="about-facts"><div><strong>02</strong><span>projets en ligne</span></div><div><strong>DWWM</strong><span>formation 2025–2027</span></div><div><strong>2027</strong><span>objectif alternance</span></div></div>
     </Section>
   );
 }

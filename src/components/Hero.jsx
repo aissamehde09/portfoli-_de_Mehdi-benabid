@@ -9,7 +9,7 @@ const socialLinks = [
   { href: "mailto:benabid.mehdi2009@gmail.com", icon: faEnvelope, label: "Email" },
 ];
 
-export function Hero() {
+export function Hero() { 
   return (
     <section id="accueil" className="hero">
       <img src="/hero-code-bg.png" alt="" aria-hidden="true" className="hero-image" fetchPriority="high" />
@@ -17,8 +17,8 @@ export function Hero() {
       <div className="site-container hero-layout">
         <motion.div className="hero-copy" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
           <p className="eyebrow hero-eyebrow">Développeur web junior · Nanterre</p>
-          <h1>Mehdi<br /><span>Benabid.</span></h1>
-          <p className="hero-tagline">Des idées aux interfaces.<br />Du code aux projets concrets.</p>
+          <h1>Mehdi <span>Benabid.</span></h1>
+          <p className="hero-tagline">Des idées aux interfaces. Du code au concret.</p>
           <p className="hero-description">Je développe des applications web claires, soignées et accessibles. À la recherche d'une alternance pour 2027.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projets">Découvrir mes projets <FontAwesomeIcon icon={faArrowRight} /></a>

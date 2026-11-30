@@ -36,6 +36,14 @@ export const projects = [
     githubUrl: "https://github.com/aissamehde09",
     type: "artisan",
   },
+  {
+    title: "Poilorama",
+    description: "Un site vitrine d'électro-épilation pour présenter les prestations, consulter les informations pratiques et accéder à la prise de rendez-vous.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://poilorama.vercel.app/",
+    image: "/project-poilorama.png",
+    type: "poilorama",
+  },
 ];
 
 export const skillGroups = [

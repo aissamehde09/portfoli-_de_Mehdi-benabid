@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars, faDownload, faMoon, faSun, faXmark } from "@fortawesome/free-solid-svg-icons";
 import { navItems } from "../data/portfolio";
@@ -7,15 +7,8 @@ import { navItems } from "../data/portfolio";
 export function Navbar({ theme, onToggleTheme }) {
   const [isOpen, setIsOpen] = useState(false);
   const [active, setActive] = useState("#accueil");
-  const [scrolled, setScrolled] = useState(false);
-
-  const { scrollYProgress } = useScroll();
-  const scaleX = useSpring(scrollYProgress, { stiffness: 200, damping: 30, restDelta: 0.001 });
-
   useEffect(() => {
     const onScroll = () => {
-      setScrolled(window.scrollY > 16);
-
       const sections = navItems
         .map((item) => document.querySelector(item.href))
         .filter(Boolean);
@@ -43,16 +36,11 @@ export function Navbar({ theme, onToggleTheme }) {
   const themeLabel = theme === "dark" ? "Activer le mode jour" : "Activer le mode nuit";
   return (
     <motion.header
-      className={`site-header ${scrolled ? "is-scrolled" : ""}`}
+      className="site-header"
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
     >
-      {/* Scroll progress bar */}
-      <motion.div
-        className="scroll-progress-bar absolute bottom-0 left-0 right-0 h-[2px] origin-left bg-gradient-neon-h"
-        style={{ scaleX }}
-      />
       <nav className="site-container navigation" aria-label="Navigation principale">
         <motion.a
           href="#accueil"
